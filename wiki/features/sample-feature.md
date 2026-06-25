@@ -22,3 +22,8 @@ When a real PRD is ingested for this feature, the LLM will:
 | Date | Source | Action |
 |------|--------|--------|
 | 2026-06-25 | prd-sample-v1.md | Initial feature page creation |
+
+## Related
+
+- [[_index]]
+- [[operations/index]]
